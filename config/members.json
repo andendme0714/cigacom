@@ -1,9 +1,8 @@
 [
-  { "id": "member_00", "name": "심가을(갠방용)", "channel": "@심가을-S", "tag": "대표" },
-  { "id": "member_01", "name": "심가을", "channel": "@돌아온킹스맨", "tag": "대표" },
-  { "id": "member_02", "name": "구니스", "channel": "@구구단_구니스", "tag": "멤버" },
-  { "id": "member_03", "name": "차선호", "channel": "@차선호의폭스키굴", "tag": "멤버" },
-  { "id": "member_04", "name": "주영", "channel": "@탈모치료사주영-h8s", "tag": "멤버" },
+  { "id": "member_01", "name": "심가을(갠방용)", "channel": "@심가을-S", "tag": "대표" },
+  { "id": "member_02", "name": "심가을", "channel": "@돌아온킹스맨", "tag": "대표" },
+  { "id": "member_03", "name": "구니스", "channel": "@구구단_구니스", "tag": "멤버" },
+  { "id": "member_04", "name": "차선호", "channel": "@차선호의폭스키굴", "tag": "멤버" },
   { "id": "member_05", "name": "준호", "channel": "@햄찌주노", "tag": "멤버" },
   { "id": "member_06", "name": "김선재", "channel": "@김선재입니다", "tag": "멤버" },
   { "id": "member_07", "name": "연준", "channel": "@이건쌈반데연준", "tag": "멤버" },
