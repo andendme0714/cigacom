@@ -10,11 +10,13 @@
   { "id": "member_08", "name": "최시훈", "channel": "@지능검사전문가최사훈", "tag": "멤버" },
   { "id": "member_09", "name": "로운", "channel": "@킹스맨레이블로운", "tag": "멤버" },
   { "id": "member_11", "name": "강우", "channel": "@킹스맨레이블_강우", "tag": "멤버" },
-  { "id": "member_12", "name": "김혁", "channel": "@카페알바김혁", "tag": "멤버" },
-  { "id": "member_13", "name": "도훈", "channel": "@토지매입합니다_도훈", "tag": "멤버" },
-  { "id": "member_14", "name": "하답", "channel": "@저혈압치료사_하답", "tag": "멤버" },
-  { "id": "member_15", "name": "창욱", "channel": "@킹스맨레이블창욱", "tag": "멤버" },
-  { "id": "member_16", "name": "재강", "channel": "@정재강-0701", "tag": "멤버" },
-  { "id": "member_17", "name": "시원", "channel": "@외쳐그이름갓시원", "tag": "멤버" },
-  { "id": "member_18", "name": "수빈", "channel": "@상담사최수빈", "tag": "멤버" }
+  { "id": "member_12", "name": "은호", "channel": "@은호입네다", "tag": "멤버" },
+  { "id": "member_13", "name": "김혁", "channel": "@카페알바김혁", "tag": "멤버" },
+  { "id": "member_14", "name": "도훈", "channel": "@토지매입합니다_도훈", "tag": "멤버" },
+  { "id": "member_15", "name": "하답", "channel": "@저혈압치료사_하답", "tag": "멤버" },
+  { "id": "member_16", "name": "차승현", "channel": "@킹스맨_차승현", "tag": "멤버" },
+  { "id": "member_17", "name": "창욱", "channel": "@킹스맨레이블창욱", "tag": "멤버" },
+  { "id": "member_18", "name": "재강", "channel": "@정재강-0701", "tag": "멤버" },
+  { "id": "member_19", "name": "시원", "channel": "@외쳐그이름갓시원", "tag": "멤버" },
+  { "id": "member_20", "name": "수빈", "channel": "@상담사최수빈", "tag": "멤버" }
 ]
